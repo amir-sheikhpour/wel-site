@@ -1,0 +1,95 @@
+/* تنظیمات کلی صفحه */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* بدنه صفحه */
+body {
+    background-color:rgb(229, 103, 139);
+    font-family: Arial, sans-serif;
+justify-items: auto;
+    display: flex;
+    justify-content: center;
+    
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* کارت اصلی */
+.card {
+    width: 650px;
+    background-color: rgba(255, 246, 245, 0.581);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+    box-shadow: 0 10px 30px rgba(175, 16, 16, 0.1);
+}
+
+/* بخش معرفی */
+.profile {
+    flex: 1;
+}
+
+.profile img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
+
+.profile p {
+    color: #b001797b;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+/* دکمه های شبکه اجتماعی */
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15 px;
+    width: 180px;
+}
+
+.social-links a {
+    text-decoration: none;
+    background-color: #e3f3f3;
+    color: #d7b3b3;
+
+    padding: 25px;
+    text-align: center;
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+/* افکت حرکت موس */
+.social-links a:hover {
+    background-color: #a8dada;
+    transform: translateY(-3px);
+}
+
+/* سازگاری با موبایل */
+@media (max-width: 700px) {
+    .card {
+        width: 90%;
+        /* flex-direction: column; */
+        text-align: center;
+    }
+
+    .social-links {
+        width: 100%;
+    }
+}
